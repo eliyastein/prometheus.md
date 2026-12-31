@@ -43,7 +43,8 @@ Or try a bigger question.
 
 ## Install the plugin
 
-Both agents use the same [marketplace](.claude-plugin/marketplace.json) and [skill][skill].
+Codex and Claude Code use the same [marketplace](.claude-plugin/marketplace.json).
+Pi reads [package.json](package.json). All three load the same [skill][skill].
 If you already installed a standalone copy, remove it first to avoid duplicate entries.
 
 ### [Codex CLI][codex]
@@ -66,13 +67,26 @@ Start a new session and type `/prometheus` to find the skill in the command menu
 Inside Claude Code you can also run
 `/plugin install prometheus --marketplace eliyastein/prometheus.md`.
 
+### [Pi][pi]
+
+```sh
+pi install git:github.com/eliyastein/prometheus.md
+```
+
+Start a new session and type `/skill:prometheus`.
+
+To try it once without installing, run
+`pi --skill plugins/prometheus/skills/prometheus` from the root of this checkout.
+
 For a local install, run the shell commands from the root of this checkout
-and replace `eliyastein/prometheus.md` with `"$PWD"`.
+and replace `eliyastein/prometheus.md` with `"$PWD"`. In Pi, replace the
+whole `git:` source with `"$PWD"`.
 
 ## Pick your circuits
 
 The first `prometheus` names the plugin and the second names the skill. Use
-`$prometheus:prometheus` in Codex or `/prometheus:prometheus` in Claude Code.
+`$prometheus:prometheus` in Codex, `/prometheus:prometheus` in Claude Code
+or `/skill:prometheus` in Pi.
 
 ```text
 $prometheus:prometheus 3 Give me a testable definition of "ready to ship".
@@ -119,3 +133,4 @@ The [Sacred Chao][chao] header image by Trent Buck, modified by AnonMoos, is in 
 [skill]: plugins/prometheus/skills/prometheus/SKILL.md
 [codex]: https://developers.openai.com/codex/plugins/build/
 [claude]: https://code.claude.com/docs/en/plugin-marketplaces
+[pi]: https://pi.dev/packages

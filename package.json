@@ -1,0 +1,9 @@
+{
+  "name": "prometheus-md",
+  "version": "0.1.0",
+  "description": "Prometheus brings Robert Anton Wilson's eight circuits to AI agents.",
+  "license": "MIT",
+  "pi": {
+    "skills": ["./plugins/prometheus/skills"]
+  }
+}
