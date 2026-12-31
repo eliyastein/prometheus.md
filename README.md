@@ -1,6 +1,10 @@
-# PROMETHEUS.md
+<p align="center">
+  <img src="assets/sacred-chao.svg" width="144" alt="Sacred Chao with a pentagon and golden apple">
+</p>
 
-**Eight ways to look at the same thing. Flip as many switches as you like.**
+<h1 align="center">PROMETHEUS.md</h1>
+
+<p align="center"><strong>Eight ways to look at the same thing.</strong></p>
 
 Prometheus is a [one-file skill][skill] for AI agents. It turns Robert Anton Wilson's
 [eight circuits of consciousness][circuits] into eight questions an agent can ask while it works.
@@ -108,6 +112,9 @@ idea of giving an agent a little field manual for changing its state of mind.
 
 [MIT](LICENSE)
 
+The [Sacred Chao][chao] header image by Trent Buck, modified by AnonMoos, is in the public domain.
+
+[chao]: https://commons.wikimedia.org/wiki/File:Sacred-Chao.svg
 [circuits]: https://en.wikipedia.org/wiki/Eight-circuit_model_of_consciousness
 [skill]: plugins/prometheus/skills/prometheus/SKILL.md
 [codex]: https://developers.openai.com/codex/plugins/build/
