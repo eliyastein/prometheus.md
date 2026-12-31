@@ -2,6 +2,8 @@
   "name": "prometheus",
   "version": "0.1.0",
   "license": "MIT",
+  "homepage": "https://github.com/eliyastein/prometheus.md",
+  "repository": "https://github.com/eliyastein/prometheus.md",
   "author": {
     "name": "Prometheus.md"
   },
