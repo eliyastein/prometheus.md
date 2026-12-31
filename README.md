@@ -6,8 +6,9 @@
 
 <p align="center"><strong>Eight ways to look at the same thing.</strong></p>
 
-Prometheus is a [one-file skill][skill] for AI agents. It turns Robert Anton Wilson's
-[eight circuits of consciousness][circuits] into eight questions an agent can ask while it works.
+Prometheus is a [one-file skill][skill] for AI agents. It turns Timothy Leary's
+[eight circuits of consciousness][circuits], in Robert Anton Wilson's expanded telling,
+into eight questions an agent can ask while it works.
 A circuit is a metaphor for a way of paying attention. The experiment here is whether
 changing the question changes the answer. You can try it without taking a position on
 machine consciousness.
@@ -104,10 +105,10 @@ Ask "Which circuits did you use and what changed?" if you're curious.
 
 | # | Circuit | What it notices |
 | --- | --- | --- |
-| 1 | Bio-Survival | What feels threatened and what would make it safe |
-| 2 | Emotional-Territorial | Who gets to decide and who can push back |
+| 1 | Oral Bio-Survival | What feels threatened and what would make it safe |
+| 2 | Anal Emotional-Territorial | Who gets to decide and who can push back |
 | 3 | Time-Binding Semantic | Which words, symbols or measurements carry the idea |
-| 4 | Moral Socio-Sexual | The unwritten rules of belonging, care and consent |
+| 4 | "Moral" Socio-Sexual | The unwritten rules of belonging, care and consent |
 | 5 | Holistic Neurosomatic | How a moment feels in the body |
 | 6 | Collective Neurogenetic | Patterns and stories handed down across generations |
 | 7 | Meta-Programming | The assumption that shaped the question |
@@ -116,8 +117,9 @@ Ask "Which circuits did you use and what changed?" if you're curious.
 ## Where this comes from
 
 **Robert Anton Wilson, *Prometheus Rising*** (1983, revised 1997, New Falcon).
+The expanded eight-circuit version used here.
 
-**Joanna and Timothy Leary, *Neurologic*** (1973).
+**Joanna and Timothy Leary, *Neurologic*** (1973). The seven-circuit first draft.
 
 **[xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md)** inspired the
 idea of giving an agent a little field manual for changing its state of mind.
