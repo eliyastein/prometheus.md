@@ -1,0 +1,16 @@
+{
+  "name": "prometheus-md",
+  "owner": {
+    "name": "Prometheus.md"
+  },
+  "metadata": {
+    "description": "Prometheus brings Robert Anton Wilson's eight circuits to AI agents."
+  },
+  "plugins": [
+    {
+      "name": "prometheus",
+      "source": "./plugins/prometheus",
+      "category": "Productivity"
+    }
+  ]
+}
