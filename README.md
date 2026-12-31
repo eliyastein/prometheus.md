@@ -68,6 +68,13 @@ Start a new session and type `/prometheus` to find the skill in the command menu
 Inside Claude Code you can also run
 `/plugin install prometheus --marketplace eliyastein/prometheus.md`.
 
+If your version has no `--marketplace` flag, use two steps.
+
+```text
+/plugin marketplace add eliyastein/prometheus.md
+/plugin install prometheus@prometheus-md
+```
+
 ### [Pi][pi]
 
 ```sh
