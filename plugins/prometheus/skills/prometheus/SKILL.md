@@ -17,7 +17,7 @@ Borrow another universe for a minute. Bring back something the user can use.
 ## Set the switches
 
 Use Wilson's numbering below. Activation means changing what you attend to for this task.
-Treat the circuits as imaginative exercises. Keep the facts, permissions and requested
+Treat the circuits as cognitive exercises. Keep the facts, permissions and requested
 output intact. Make no claims about your own sensations, consciousness or hidden abilities.
 
 - If the user picks circuits, use exactly those. Accept numbers, names or both, in any
